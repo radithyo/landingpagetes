@@ -91,7 +91,7 @@
     bottom: -0.25em;
   }
   sup {
-    top: -0.5em;`
+    top: -0.5em;
   }
   table {
     text-indent: 0;
@@ -113,6 +113,7 @@
   img, svg, video, canvas, audio, iframe, embed, object {
     display: block;
     vertical-align: middle;
+
   }
   img, video {
     max-width: 100%;
